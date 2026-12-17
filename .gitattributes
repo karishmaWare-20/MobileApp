@@ -1,0 +1,6 @@
+* text=auto
+*.swift text eol=lf
+*.json text eol=lf
+*.plist text eol=lf
+*.storyboard text eol=lf
+*.md text eol=lf
